@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "serverpack:enderite"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "serverpack:enderite"
+      }
+    ]
+  }
+}
